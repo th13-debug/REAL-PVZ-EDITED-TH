@@ -1,0 +1,229 @@
+﻿cl : command line  warning D9002: ignoring unknown option '/arch:armv8.8'
+  Zombie.cpp
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\SexyAppFramework\KeyCodes.h(8,14): warning C4091: 'typedef ': ignored on left of 'Sexy::KeyCode' when no variable is declared
+  (compiling source file '../Lawn/Zombie.cpp')
+  
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Sexy.TodLib\TodCommon.h(133,82): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../Lawn/Zombie.cpp')
+  
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Sexy.TodLib\TodCommon.h(135,84): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '../Lawn/Zombie.cpp')
+  
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(176,17): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(375,42): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(479,39): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(517,39): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(558,34): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(568,39): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1347,33): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1356,33): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1371,87): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1372,12): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1374,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1379,30): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1380,49): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1653,36): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1720,25): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1754,62): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1754,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1813,26): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1814,20): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1819,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(1819,53): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2050,31): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2094,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2094,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2097,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2170,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2170,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2172,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2172,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2227,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2227,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2236,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2236,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2238,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2238,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2293,74): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2297,75): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2297,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2299,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2299,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2414,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2414,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2473,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2473,55): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2581,53): warning C4244: '*=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2582,56): warning C4244: '*=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2637,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2637,47): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2740,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2740,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2745,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2745,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2860,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2860,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2865,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2865,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2909,27): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2909,17): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2916,27): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2916,17): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2955,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2955,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2960,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(2960,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3003,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3003,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3008,71): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3008,61): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3057,52): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3061,33): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3065,70): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3090,52): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3094,33): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3107,53): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3107,53): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3107,53): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3107,53): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3107,53): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3160,27): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3188,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3188,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3281,13): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3360,22): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3423,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3427,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3466,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3470,40): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3506,22): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3519,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3537,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3537,26): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3556,53): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3557,53): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3558,59): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3559,59): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3560,59): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3561,59): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3562,50): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3563,59): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3564,25): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3631,36): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(3774,36): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4019,20): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4031,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4085,21): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4302,13): warning C4101: 'theZombie': unreferenced local variable
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4712,24): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4794,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4801,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4934,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4934,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4938,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4938,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4945,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4945,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4949,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4949,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4956,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4956,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4960,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(4960,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(5221,65): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(5521,80): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(5521,61): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(5745,13): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6050,9): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6109,23): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6112,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6138,73): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6138,73): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6138,73): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6138,73): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6138,73): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,53): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,53): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,53): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,53): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,53): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,31): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,31): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,31): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,31): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,31): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,20): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,20): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,20): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,20): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6139,20): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6577,28): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6704,118): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6704,104): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(6704,49): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7040,24): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7053,51): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,58): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,58): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,58): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,58): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,58): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,33): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,33): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,33): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,33): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7058,33): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7528,122): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7528,108): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(7528,70): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(8573,93): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(8573,87): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9874,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9935,24): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9936,24): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9946,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9946,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9951,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(9951,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10022,31): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10022,31): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10022,31): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10022,31): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10022,31): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10025,40): warning C4244: '-=': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10025,40): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10025,40): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10025,40): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10025,40): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10053,31): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10053,31): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10053,31): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10053,31): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10053,31): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10056,40): warning C4244: '-=': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10056,40): warning C4244:         with
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10056,40): warning C4244:         [
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10056,40): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10056,40): warning C4244:         ]
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10071,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10071,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10074,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10074,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10086,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10086,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10089,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10089,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10642,9): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(10684,13): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11351,73): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11486,5): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11509,36): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11777,17): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11966,26): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(12057,56): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(12057,50): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(12379,9): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(12610,21): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Lawn\Zombie.cpp(11487,1): warning C4715: 'Zombie::GetBobsledPosition': not all control paths return a value
+Board.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+  SexyAppBase.vcxproj -> C:\Users\t12hiago\Downloads\PVZ EDITED EDITION UWU\main\Debug\LawnProject.exe

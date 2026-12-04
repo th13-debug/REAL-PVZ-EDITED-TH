@@ -1,0 +1,20 @@
+<Emitter>
+  <Name>LaserGlow</Name>
+  <SpawnMinActive>1</SpawnMinActive>
+  <ParticleDuration>180</ParticleDuration>
+  <ParticleStretch>0 1,1.5</ParticleStretch>
+  <SystemDuration>180</SystemDuration>
+  <EmitterOffsetX>360</EmitterOffsetX>
+  <Image>IMAGE_LASERGLOW</Image>
+  <Additive>1</Additive>
+  <SystemAlpha>1,10 0</SystemAlpha>
+</Emitter>
+<Emitter>
+  <SpawnMinActive>1</SpawnMinActive>
+  <ParticleDuration>180</ParticleDuration>
+  <ParticleStretch>0 1,1.5</ParticleStretch>
+  <SystemDuration>180</SystemDuration>
+  <EmitterOffsetX>360</EmitterOffsetX>
+  <Image>IMAGE_WHITECENTERLASER</Image>
+  <SystemAlpha>1,10 0</SystemAlpha>
+</Emitter>
