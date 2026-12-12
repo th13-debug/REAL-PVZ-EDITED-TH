@@ -1,6 +1,7 @@
 #include <time.h>
 #include "LawnApp.h"
 #include "Lawn/Board.h"
+#include "Lawn/System/GamepadControls.h"
 #include "Lawn/Plant.h"
 #include "Lawn/Zombie.h"
 #include "Lawn/Cutscene.h"
@@ -1660,6 +1661,9 @@ void LawnApp::UpdateFrames()
 				}
 			}
 		}
+
+		// Before the widgets update: synthetic clicks must not be sent from inside the widget update loop.
+		GamepadControls_Update(this);
 
 		SexyApp::UpdateFrames();
 

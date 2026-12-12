@@ -395,6 +395,8 @@ void WidgetManager::DrawWidgetsTo(Graphics* g)
 	mCurG = NULL;
 }
 
+void GamepadControls_DrawCursor(Sexy::Graphics* g);   // Lawn/System/GamepadControls.cpp
+
 bool WidgetManager::DrawScreen()
 {
 	SEXY_AUTO_PERF("WidgetManager::DrawScreen");
@@ -462,6 +464,14 @@ bool WidgetManager::DrawScreen()
 	}
 	
 	FlushDeferredOverlayWidgets(0x7FFFFFFF);
+
+	// Gamepad cursor: drawn last, so it is on top of everything like the regular cursor
+	if (aDirtyCount > 0)
+	{
+		Graphics aCursorG(aScrG);
+		aCursorG.Translate(-mMouseDestRect.mX, -mMouseDestRect.mY);
+		GamepadControls_DrawCursor(&aCursorG);
+	}
 
 	if (aDDImage != NULL && surfaceLocked)
 		aDDImage->UnlockSurface();

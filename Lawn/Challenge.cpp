@@ -472,7 +472,18 @@ void Challenge::LoadBeghouledBoardState(BeghouledBoardState* theBoardState)
 		theBoardState->mSeedType[aPlant->mPlantCol][aPlant->mRow] = aPlant->mSeedType;
 }
 
-//0x41F380
+// Add this helper function near the top of Challenge.cpp (after includes)
+static int CalculateInitialSeedDelay(int aSeedIndex)
+{
+	// Each seed gets an additional 5 seconds (300 frames) delay stacked
+	// Seed 0: 5 seconds (300 frames)
+	// Seed 1: 10 seconds (600 frames)
+	// Seed 2: 15 seconds (900 frames)
+	// etc.
+	return 300 * (aSeedIndex + 1);
+}
+
+// In Challenge::InitLevel(), update all AddSeed calls:
 void Challenge::InitLevel()
 {
 	if (mApp->mGameMode == GAMEMODE_CHALLENGE_RAINING_SEEDS)
@@ -485,7 +496,7 @@ void Challenge::InitLevel()
 		mChallengeState = STATECHALLENGE_STORM_FLASH_2;
 		mChallengeStateCounter = 100;
 		mApp->PlayFoley(FOLEY_RAIN);
-	}	
+	}
 	if (mApp->mGameMode == GAMEMODE_CHALLENGE_BIG_TIME)
 	{
 		mChallengeState = STATECHALLENGE_STORM_FLASH_2;
@@ -494,10 +505,11 @@ void Challenge::InitLevel()
 	}
 	if (mApp->IsFinalBossLevel())
 	{
-		mBoard->mSeedBank->AddSeed(SEED_CABBAGEPULT);
-		mBoard->mSeedBank->AddSeed(SEED_JALAPENO);
-		mBoard->mSeedBank->AddSeed(SEED_CABBAGEPULT);
-		mBoard->mSeedBank->AddSeed(SEED_ICESHROOM);
+		int aSeedIndex = 0;
+		mBoard->mSeedBank->AddSeed(SEED_CABBAGEPULT, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_JALAPENO, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_CABBAGEPULT, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_ICESHROOM, false, CalculateInitialSeedDelay(aSeedIndex++));
 		mConveyorBeltCounter = 1000;
 	}
 	if (mApp->mGameMode == GAMEMODE_CHALLENGE_ZEN_GARDEN)
@@ -507,18 +519,20 @@ void Challenge::InitLevel()
 	}
 	if (mApp->mGameMode == GAMEMODE_CHALLENGE_COLUMN)
 	{
-		mBoard->mSeedBank->AddSeed(SEED_POTATOMINE);
-		mBoard->mSeedBank->AddSeed(SEED_TALLNUT);
-		mBoard->mSeedBank->AddSeed(SEED_MELONPULT);
-		mBoard->mSeedBank->AddSeed(SEED_MAGNETSHROOM);
-		mBoard->mSeedBank->AddSeed(SEED_INSTANT_COFFEE);
-		mBoard->mSeedBank->AddSeed(SEED_MELONPULT);
+		int aSeedIndex = 0;
+		mBoard->mSeedBank->AddSeed(SEED_POTATOMINE, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_TALLNUT, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_MELONPULT, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_MAGNETSHROOM, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_INSTANT_COFFEE, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_MELONPULT, false, CalculateInitialSeedDelay(aSeedIndex++));
 		mConveyorBeltCounter = 1000;
 	}
 	if (mApp->mGameMode == GAMEMODE_CHALLENGE_INVISIGHOUL)
 	{
-		mBoard->mSeedBank->AddSeed(SEED_PEASHOOTER);
-		mBoard->mSeedBank->AddSeed(SEED_ICESHROOM);
+		int aSeedIndex = 0;
+		mBoard->mSeedBank->AddSeed(SEED_PEASHOOTER, false, CalculateInitialSeedDelay(aSeedIndex++));
+		mBoard->mSeedBank->AddSeed(SEED_ICESHROOM, false, CalculateInitialSeedDelay(aSeedIndex++));
 		mConveyorBeltCounter = 1000;
 	}
 	if (mApp->IsIZombieLevel())
@@ -657,7 +671,7 @@ void Challenge::StartLevel()
 	if (aGameMode == GAMEMODE_CHALLENGE_COLUMN)
 	{
 		mBoard->mCurrentWave = 9;
-		mBoard->mZombieCountDown = 2400;
+		mBoard->mZombieCountDown = 2400; // this mZombieCountDown value is used to determine the time until the next wave (The first wave in this case), but in this case, it seems to be set to a fixed value of 2400 for the column challenge mode.
 	}
 	if (aGameMode == GAMEMODE_CHALLENGE_AIR_RAID || aGameMode == GAMEMODE_CHALLENGE_BOBSLED_BONANZA)
 	{
@@ -1771,7 +1785,7 @@ void Challenge::UpdateConveyorBelt()
 	if (mConveyorBeltCounter > 0)
 		return;
 
-	float aConveyorSpeedMultiplier = 1;
+	float aConveyorSpeedMultiplier = 1; //this multiplier makes the conveyor belt go faster or slower depending on the level. if the multiplier is low, the conveyor go faster
 	if (mApp->IsFinalBossLevel())
 	{
 		aConveyorSpeedMultiplier = 0.875f;
@@ -2097,7 +2111,7 @@ void Challenge::UpdateConveyorBelt()
 	}
 
 	SeedType aSeedType = (SeedType)TodPickFromWeightedArray(aSeedPickArray, aSeedPickCount);
-	mBoard->mSeedBank->AddSeed(aSeedType);
+	mBoard->mSeedBank->AddSeed(aSeedType, false, 120);  // false = NOT manually spawned by player
 	mLastConveyorSeedType = aSeedType;
 }
 

@@ -820,6 +820,9 @@
     <ClCompile Include="..\Lawn\System\TypingCheck.cpp">
       <Filter>Lawn\System\System Source</Filter>
     </ClCompile>
+    <ClCompile Include="..\Lawn\System\GamepadControls.cpp">
+      <Filter>Lawn\System\System Source</Filter>
+    </ClCompile>
     <ClCompile Include="..\Lawn\System\ReanimationLawn.cpp">
       <Filter>Lawn\System\System Source</Filter>
     </ClCompile>
@@ -1394,6 +1397,9 @@
       <Filter>TodLib\Effect\Effect Include</Filter>
     </ClInclude>
     <ClInclude Include="..\Lawn\System\TypingCheck.h">
+      <Filter>Lawn\System\System Include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Lawn\System\GamepadControls.h">
       <Filter>Lawn\System\System Include</Filter>
     </ClInclude>
     <ClInclude Include="..\Lawn\System\ReanimationLawn.h">

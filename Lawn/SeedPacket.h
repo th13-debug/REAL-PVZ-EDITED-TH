@@ -23,6 +23,8 @@ public:
     bool                mActive;                                    //+0x48
     bool                mRefreshing;                                //+0x49
     int                 mTimesUsed;                                 //+0x4C
+    int                 mConveyorSpawnCounter;          //+0x50
+	bool                mHasBeenSpawned;                                   //+0x54
 
 public:
     SeedPacket();
@@ -40,6 +42,9 @@ public:
     void                FlashIfReady();
     bool                CanPickUp();
     void                SetPacketType(SeedType theSeedType, SeedType theImitaterType = SeedType::SEED_NONE);
+    void                WasUsed();
+    bool                IsVisibleInConveyor() const;  // Forward declaration only
+    bool         IsSelectableByKeybind() const;
 };
 
 class SeedBank : public GameObject
@@ -57,7 +62,8 @@ public:
     bool			    MouseHitTest(int x, int y, HitResult* theHitResult);
     inline void		    Move(int x, int y) { mX = x; mY = y; }
     bool			    ContainsPoint(int theX, int theY);
-    void			    AddSeed(SeedType theSeedType, bool thePlaceOnLeft = false);
+    // Modify the AddSeed method declaration to accept optional spawn delay parameter
+    void			    AddSeed(SeedType theSeedType, bool thePlaceOnLeft = false, int theSpawnCounter = 120);
     void			    RemoveSeed(int theIndex);
     int				    GetNumSeedsOnConveyorBelt();
     /*inline*/ int		CountOfTypeOnConveyorBelt(SeedType theSeedType);

@@ -32,14 +32,14 @@ ProjectileDefinition gProjectileDefinition[] = {  //0x69F1C0
 	{ ProjectileType::PROJECTILE_COBBIG,        0,  300 },
 	{ ProjectileType::PROJECTILE_BUTTER,        0,  40  },
 	{ ProjectileType::PROJECTILE_ZOMBIE_PEA,    0,  20  },
-	{ ProjectileType::PROJECTILE_LETTUCE,       10,  40  },
-	{ ProjectileType::PROJECTILE_ZOMBIE_SNOWPEA, 0,  20  },
-	{ ProjectileType::PROJECTILE_ZOMBIE_PUFFSHROOM, 0, 20, },
-	{ ProjectileType::PROJECTILE_PEPPER,       0,  50, },
+	{ ProjectileType::PROJECTILE_LETTUCE,       10,  40 },
+	{ ProjectileType::PROJECTILE_ZOMBIE_SNOWPEA, 0,  20 },
+	{ ProjectileType::PROJECTILE_ZOMBIE_PUFFSHROOM,0, 20},
+	{ ProjectileType::PROJECTILE_PEPPER,        0,  50, },
 	{ ProjectileType::PROJECTILE_PIERCED_SPIKE, 0,  20, },
 	{ ProjectileType::PROJECTILE_SEA_PUFF,      0,  20, },
-	{ ProjectileType::PROJECTILE_LIGHTNING,     0,  20,  },
-	{ ProjectileType::PROJECTILE_ACID,         0,  40,   }
+	{ ProjectileType::PROJECTILE_LIGHTNING,     0,  20, },
+	{ ProjectileType::PROJECTILE_ACID,         0,  40,  }
 };
 
 Projectile::Projectile()

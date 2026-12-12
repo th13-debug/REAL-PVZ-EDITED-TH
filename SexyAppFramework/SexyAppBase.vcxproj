@@ -142,6 +142,7 @@
     <ClCompile Include="..\Lawn\System\ReanimationLawn.cpp" />
     <ClCompile Include="..\Lawn\System\SaveGame.cpp" />
     <ClCompile Include="..\Lawn\System\TypingCheck.cpp" />
+    <ClCompile Include="..\Lawn\System\GamepadControls.cpp" />
     <ClCompile Include="..\Lawn\Widget\AchievementsScreen.cpp" />
     <ClCompile Include="..\Lawn\Widget\QuickplayScreen.cpp" />
     <ClCompile Include="..\Lawn\Widget\AlmanacDialog.cpp" />
@@ -664,6 +665,7 @@
     <ClInclude Include="..\Lawn\System\ReanimationLawn.h" />
     <ClInclude Include="..\Lawn\System\SaveGame.h" />
     <ClInclude Include="..\Lawn\System\TypingCheck.h" />
+    <ClInclude Include="..\Lawn\System\GamepadControls.h" />
     <ClInclude Include="..\Lawn\Widget\AchievementsScreen.h" />
     <ClInclude Include="..\Lawn\Widget\QuickplayScreen.h" />
     <ClInclude Include="..\Lawn\Widget\AlmanacDialog.h" />

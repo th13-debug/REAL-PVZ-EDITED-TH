@@ -10,6 +10,7 @@
 #include "System/PoolEffect.h"
 #include "System/PopDRMComm.h"
 #include "System/TypingCheck.h"
+#include "System/GamepadControls.h"
 #include "Widget/StoreScreen.h"
 #include "Widget/AwardScreen.h"
 #include "../Sexy.TodLib/Trail.h"
@@ -4762,7 +4763,13 @@ void Board::MouseDownWithPlant(int x, int y, int theClickCount)
 	{
 		TOD_ASSERT();
 	}
-	
+
+	/*if (mCursorObject->mSeedBankIndex >= 0 && mCursorObject->mCursorType == CursorType::CURSOR_TYPE_PLANT_FROM_BANK)
+	{
+		mSeedBank->mSeedPackets[mCursorObject->mSeedBankIndex].WasUsed();
+	}
+	*/
+
 	// 柱子关卡中，一列种植
 	if (mApp->mGameMode == GameMode::GAMEMODE_CHALLENGE_COLUMN)
 	{
@@ -6364,6 +6371,7 @@ void Board::UpdateZombieSpawning()
 	}
 
 	mZombieCountDown--;
+	//mZombieCountdown is the countdown timer for the next wave of zombies. When it reaches 0, the next wave will spawn.
 	if (mCurrentWave == mNumWaves && mApp->IsSurvivalMode())
 	{
 		if (mZombieCountDown == 0)
@@ -8749,6 +8757,7 @@ void Board::DrawUITop(Graphics* g)
 	}
 
 	mToolTip->Draw(g);
+	GamepadControls_Draw(this, g);
 	DrawDebugText(g);
 	DrawDebugObjectRects(g);
 }
@@ -9006,8 +9015,8 @@ void Board::KeyDown(KeyCode theKey)
 		return;           //antiguo código para soltar la planta del cursor al presionar 1 - 6 o X
 	} */
 	if (IsPlantInCursor() && mCursorObject->mCursorType == CursorType::CURSOR_TYPE_PLANT_FROM_USABLE_COIN &&
-		(theKey >= KeyCode::KEYCODE_1 && theKey <= KeyCode::KEYCODE_9) ||
-		(theKey >= 49 && theKey <= 57))  // 49='1' through 57='9' in ASCII
+		((theKey >= KeyCode::KEYCODE_1 && theKey <= KeyCode::KEYCODE_9) ||
+		(theKey >= 49 && theKey <= 57)))  // 49='1' through 57='9' in ASCII
 	{
 		RefreshSeedPacketFromCursor(); // Return the board seedpacket
 		mApp->PlayFoley(FoleyType::FOLEY_DROP);
@@ -9074,7 +9083,7 @@ static void TodCrash()
 //0x41B950（原版中废弃）
 void Board::KeyChar(SexyChar theChar)
 {
-	bool aCanUseKeybinds =!mPaused || mApp->mGameScene == GameScenes::SCENE_PLAYING || mApp->mCrazyDaveState != CrazyDaveState::CRAZY_DAVE_OFF;
+	bool aCanUseKeybinds = !mPaused || mApp->mGameScene == GameScenes::SCENE_PLAYING || mApp->mCrazyDaveState != CrazyDaveState::CRAZY_DAVE_OFF;
 	if (isdigit(theChar) && aCanUseKeybinds && mSeedBank->mY >= 0)
 	{
 		for (int i = 0; i <= mSeedBank->mNumPackets; i++)
@@ -9082,13 +9091,14 @@ void Board::KeyChar(SexyChar theChar)
 			int aSeedIndex = i;
 			if (theChar == '0' + aSeedIndex && mSeedBank->mNumPackets >= aSeedIndex)
 			{
-					if (aSeedIndex == 0)
-						aSeedIndex = 9;
-					else
-						aSeedIndex--;
+				if (aSeedIndex == 0)
+					aSeedIndex = 9;
+				else
+					aSeedIndex--;
 				SeedPacket* aPacket = &mSeedBank->mSeedPackets[aSeedIndex];
-				if (aPacket->mPacketType == SeedType::SEED_NONE)
-					break;
+				// Single unified check - if not selectable, do nothing
+				if (!aPacket->IsSelectableByKeybind())
+					return;
 
 				if (mCursorObject->mSeedBankIndex == aSeedIndex)
 				{
@@ -10805,7 +10815,7 @@ void Board::DropLootPiece(int thePosX, int thePosY, int theDropFactor)
 	}
 	if (mApp->mGameMode == GameMode::GAMEMODE_CHALLENGE_COLUMN)
 	{
-		aDropHit *= 5;
+		aDropHit *= 5; //aDropHit is multiplied by 5, but dosent multiply the chance of geting more loot, it multiplies the range of aDropHit, so it makes it less likely to get loot, if is divided by 5, it makes it more likely to get loot
 	}
 
 	if (mApp->IsWhackAZombieLevel())

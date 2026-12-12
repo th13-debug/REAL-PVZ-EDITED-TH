@@ -102,7 +102,7 @@ ZombieDefinition gZombieDefs[NUM_ZOMBIE_TYPES] = {  //0x69DA80
     { ZOMBIE_PAIL,              REANIM_ZOMBIE,              4,      8,      1,        3000, _S("BUCKETHEAD_ZOMBIE") },
     { ZOMBIE_NEWSPAPER,         REANIM_ZOMBIE_NEWSPAPER,    2,      11,     5,      2500,   _S("NEWSPAPER_ZOMBIE") },
     { ZOMBIE_DOOR,              REANIM_ZOMBIE,              3,      13,     10,      2750,   _S("SCREEN_DOOR_ZOMBIE") },
-    { ZOMBIE_FOOTBALL,          REANIM_ZOMBIE_FOOTBALL,     4,      16,     5,      2750,   _S("FOOTBALL_ZOMBIE") },
+    { ZOMBIE_FOOTBALL,          REANIM_ZOMBIE_FOOTBALL,     5,      16,     5,      2500,   _S("FOOTBALL_ZOMBIE") },
     { ZOMBIE_DANCER,            REANIM_DANCER,              4,      18,     5,      2750,   _S("DANCING_ZOMBIE") },
     { ZOMBIE_BACKUP_DANCER,     REANIM_BACKUP_DANCER,       1,      18,     1,      3750,   _S("BACKUP_DANCER") },
     { ZOMBIE_DUCKY_TUBE,        REANIM_ZOMBIE,              1,      21,     5,      0,      _S("DUCKY_TUBE_ZOMBIE") },
@@ -426,10 +426,8 @@ void Zombie::ZombieInitialize(int theRow, ZombieType theType, bool theVariant, Z
     case ZombieType::ZOMBIE_BLACK_FOOTBALL:  //0x522B6E
         mZombieRect = Rect(50, 0, 57, 115);
         mHelmType = HelmType::HELMTYPE_BLACKFOOTBALL;
-        mZombiePhase = ZombiePhase::PHASE_BLACKFOOTBALL_CHARGE;
         PickRandomSpeed();
-        mHelmHealth = 2000;
-		mBodyHealth = 2500;
+        mHelmHealth = 2500;
         mAnimTicksPerFrame = 6;
         mVariant = false;
         AttachHelmet();
@@ -3151,6 +3149,9 @@ void Zombie::UpdateZombieSquashHead()
 
 void Zombie::UpdateZombieBlackFootball()
 {
+    if (!mHasHead || IsDeadOrDying())
+        return;
+
     Plant* aPlant = FindPlantTarget(ZombieAttackType::ATTACKTYPE_CHEW);
     Zombie* aZombie = FindZombieTarget();
     if (mZombiePhase == ZombiePhase::PHASE_BLACKFOOTBALL_CHARGE && (aPlant || (aZombie && aZombie->mMindControlled)))

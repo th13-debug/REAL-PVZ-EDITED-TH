@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\Music.obj",
+            "outputs": [
+                "Debug\\Music.h.obj.dt.module.json",
+                "Debug\\Music.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

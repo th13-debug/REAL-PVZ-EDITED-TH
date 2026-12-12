@@ -27,6 +27,8 @@ SeedPacket::SeedPacket()
 	mSlotMachineCountDown = 0;
 	mSlotMachiningNextSeed = SeedType::SEED_NONE;
 	mTimesUsed = 0;
+	mConveyorSpawnCounter = 0;
+	//mHasBeenSpawned = false;
 }
 
 //0x487070
@@ -137,6 +139,12 @@ void SeedPacket::SetActivate(bool theActive)
 //0x487250
 void SeedPacket::Update()
 {
+
+	if (mConveyorSpawnCounter > 0)
+	{
+		mConveyorSpawnCounter--;
+	}
+
 	if (mApp->mGameScene != GameScenes::SCENE_PLAYING || mPacketType == SeedType::SEED_NONE)
 	{
 		return;
@@ -1289,8 +1297,38 @@ bool SeedBank::ContainsPoint(int theX, int theY)
 	return theX >= mX && theX < mX + mWidth && theY >= mY && theY < mY + mHeight;
 }
 
+//0x487XXX
+bool SeedPacket::IsVisibleInConveyor() const
+{
+	// Packet is visible in conveyor when it has scrolled into the visible area
+	// The seed bank width determines the right edge of the visible region
+	// Packets start off-screen (mOffsetX ~515) and scroll left (mOffsetX decreases)
+	// When mOffsetX < mSeedBank->mWidth, the packet is at least partially visible
+	if (!mBoard->HasConveyorBeltSeedBank())
+		return true;  // Non-conveyor seeds are always selectable
+
+	// The packet is drawn at (mX + mOffsetX) in seed bank coordinates (mX is the slot position),
+	// and the belt is clipped to x in [90, 501) (see SeedBank::Draw). The packet counts as
+	// visible once its left edge is inside that clip region.
+	const int aBeltRightEdge = 561;
+	const int aBeltLeftEdge = 90;
+	int aLeft = (int)(mX + mOffsetX);
+	return aLeft < aBeltRightEdge && aLeft + SEED_PACKET_WIDTH > aBeltLeftEdge;
+}
+
+bool SeedPacket::IsSelectableByKeybind() const
+{
+	// Can only be selected by keybind if:
+	// 1. Has a valid seed type
+	// 2. Spawn delay is complete (mConveyorSpawnCounter == 0)
+	// 3. Is visible on screen (for conveyor belt)
+	return mPacketType != SeedType::SEED_NONE &&
+		mConveyorSpawnCounter == 0 &&
+		IsVisibleInConveyor();
+}
+
 //0x489A50
-void SeedBank::AddSeed(SeedType theSeedType, bool thePlaceOnLeft)
+void SeedBank::AddSeed(SeedType theSeedType, bool thePlaceOnLeft, int theSpawnCounter)
 {
 	TOD_ASSERT(mBoard->HasConveyorBeltSeedBank());
 	TOD_ASSERT(theSeedType != SeedType::SEED_NONE);
@@ -1308,10 +1346,12 @@ void SeedBank::AddSeed(SeedType theSeedType, bool thePlaceOnLeft)
 	aSeedPacket->mRefreshing = false;
 	aSeedPacket->mActive = true;
 	aSeedPacket->mOffsetX = 515 - (SEED_PACKET_WIDTH + 1) * aNumSeeds;
+
 	if (thePlaceOnLeft)
 	{
 		aSeedPacket->mOffsetX = 0;
 	}
+	aSeedPacket->mConveyorSpawnCounter = theSpawnCounter;  // Set spawn delay
 	if (aNumSeeds > 0)
 	{
 		SeedPacket* aPrevPacket = &mSeedPackets[aNumSeeds - 1];
